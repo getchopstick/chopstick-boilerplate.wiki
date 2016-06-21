@@ -1,4 +1,4 @@
-- [Bower](http://bower.io/) as a dependency manager
+- [Bower](http://bower.io/) as a package manager
 - [Sass](http://sass-lang.com/) as a scss preprocessor
 - [Jekyll](http://jekyllrb.com/) as a static site generator
 - [Gulp](http://gulpjs.com/) as a build system
