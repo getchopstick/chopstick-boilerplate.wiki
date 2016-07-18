@@ -4,4 +4,4 @@ The boilerplate can be used as a **styleguide**, to build **static websites** or
 
 ## Need  help?
 - Ask your question on twitter: [@GetChopstick](https://twitter.com/GetChopstick)
-- [Join the Slack channel](https://getchopstick.herokuapp.com)
+- [Join us on Slack](https://getchopstick.herokuapp.com)
