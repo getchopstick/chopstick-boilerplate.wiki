@@ -12,11 +12,6 @@ Install [bundler](http://bundler.io) and the necessary Ruby dependencies:
     gem update --system && gem install bundler
     bundle install
 
-Install [bower](http://bower.io) and the necessary JavaScript dependencies:
-
-    npm install -g bower
-    bower install
-
 Install [gulp](http://gulpjs.com/) and the necessary gulp dependencies:
 
     npm install -g gulp
