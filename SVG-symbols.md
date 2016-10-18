@@ -1,4 +1,4 @@
-Chopstick uses svg-symbols for symbols. 
+Chopstick uses svg-symbols. More information about this technique can be found [here](https://css-tricks.com/svg-symbol-good-choice-icons/). 
 
 ## Workflow
 - draw your icons in the `_artwork/icons.sketch` file
