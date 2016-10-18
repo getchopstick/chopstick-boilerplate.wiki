@@ -1,4 +1,4 @@
-Chopstick comes with some templates to help you quickly create favicons for your project. We use only the basic favicon and touch-icon sizes. More information about favicons and touch icons can be found [here](https://github.com/audreyr/favicon-cheat-sheet)
+Chopstick Boilerplate comes with some templates to help you quickly create favicons for your project. We use only the basic favicon and touch-icon sizes. More information about favicons and touch icons can be found [here](https://github.com/audreyr/favicon-cheat-sheet)
 
 ## Creating
 In the [_artwork](https://github.com/getchopstick/chopstick-boilerplate/tree/master/_artwork) folder you will find two favicon files:
