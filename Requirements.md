@@ -1,4 +1,4 @@
-- [Bower](http://bower.io/) as a package manager
-- [Sass](http://sass-lang.com/) as a scss preprocessor
-- [Jekyll](http://jekyllrb.com/) as a static site generator
-- [Gulp](http://gulpjs.com/) as a build system
+- [Ruby](https://www.ruby-lang.org) and [rubygems](https://rubygems.org)
+- [Node 6.6.0](http://nodejs.org) and [npm 3.10.3](https://npmjs.org) or [NVM](https://github.com/creationix/nvm)
+- [Bundler](http://bundler.io/) 
+- [Gulp](http://gulpjs.com/)
