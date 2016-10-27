@@ -10,14 +10,15 @@ We use the following layers according to the [ITCSS](http://itcss.io/) structure
 5. Objects: contains cosmetic-free design patterns 
 6. Components: contains designed components, chunks of UI (these are maintained in the boilerplate as they are specific to this) 
 7. Plugins: contains third-party plugin styles 
-8. Utilities: contains helper classes 9. Shame: nasty, hacky, quick-fix CSS
+8. Utilities: contains helper classes
+9. Shame: nasty, hacky, quick-fix CSS
 
 ## Changing something in the Sass framework
 
-We try to keep the code as modular as possible. So you can comment out what you don’t use.
+We try to keep the code as modular as possible so you can comment out what you don’t use.
 
 If you want to change something within the Sass framework you have 3 options:
 
 1. Change the settings and default appearance by overriding the variables in the settings file of your project.
 2. Create a pull request on the source code in the [chopstick-sass](https://github.com/getchopstick/chopstick-sass) repository.
-3. Copy the original file in you own project. This means you will have to do manual updates in the future.
+3. Copy the original file into your own project. This means you will have to do manual updates in the future.
